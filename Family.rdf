@@ -1,0 +1,970 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/kapar/ontologies/2025/10/Family/"
+     xml:base="http://www.semanticweb.org/kapar/ontologies/2025/10/Family/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:Family="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#divorceParticipant -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#divorceParticipant">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Divorce"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Person"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#hasChild -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#hasChild">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#hasFather"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#hasMother"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Person"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Person"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#hasFather -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#hasFather">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Person"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Male"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#hasMother -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#hasMother">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Person"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Female"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#hasSpouse -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#hasSpouse">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#hasSpouse"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Person"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Person"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriageParticipant -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriageParticipant">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Marriage"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Person"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#birthYear -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#birthYear">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Person"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#deathYear -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#deathYear">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Person"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#divorceYear -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#divorceYear">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Divorce"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriageYear -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriageYear">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Marriage"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#name -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#name">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Person"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Divorce -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Divorce"/>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Female -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Female">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Male -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Male">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Marriage -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Marriage"/>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Person -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Person"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#alena_sokolova_jr -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#alena_sokolova_jr">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Female"/>
+        <Family:hasFather rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#ilya_sokolov"/>
+        <Family:hasMother rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marina_petrova"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2020</Family:birthYear>
+        <Family:name>Алена Соколова Мл.</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#alexey_petrov -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#alexey_petrov">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Male"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#artem_petrov"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#sofia_petrova"/>
+        <Family:hasFather rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#oleg_petrov"/>
+        <Family:hasMother rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#irina_smirnova"/>
+        <Family:hasSpouse rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#yulia_kuznetsova"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1981</Family:birthYear>
+        <Family:name>Алексей Петров</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#andrei_ivanov -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#andrei_ivanov">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Male"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#elena_ivanova_jr"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#pavel_ivanov_jr"/>
+        <Family:hasFather rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#pavel_ivanov"/>
+        <Family:hasMother rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#olga_ivanova"/>
+        <Family:hasSpouse rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#galina_sokolova"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1961</Family:birthYear>
+        <Family:name>Андрей Иванов</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#anna_petrova -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#anna_petrova">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Female"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#oleg_petrov"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#tatiana_petrova"/>
+        <Family:hasSpouse rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#ivan_petrov"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1932</Family:birthYear>
+        <Family:deathYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2010</Family:deathYear>
+        <Family:name>Анна Петрова</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#anna_smirnova_jr -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#anna_smirnova_jr">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Female"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#oksana_fedorova"/>
+        <Family:hasFather rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#viktor_smirnov"/>
+        <Family:hasMother rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#tatiana_petrova"/>
+        <Family:hasSpouse rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#mikhail_fedorov"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1986</Family:birthYear>
+        <Family:name>Анна Смирнова Мл.</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#artem_petrov -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#artem_petrov">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Male"/>
+        <Family:hasFather rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#alexey_petrov"/>
+        <Family:hasMother rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#yulia_kuznetsova"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2014</Family:birthYear>
+        <Family:name>Артем Петров</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#daria_morozova -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#daria_morozova">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Female"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#maksim_ivanov"/>
+        <Family:hasSpouse rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#pavel_ivanov_jr"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1985</Family:birthYear>
+        <Family:name>Дарья Морозова</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#denis_orlov -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#denis_orlov">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Male"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#egor_orlov"/>
+        <Family:hasSpouse rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marina_petrova"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1983</Family:birthYear>
+        <Family:name>Денис Орлов</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#divorce_dmitry_natalia_1994 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#divorce_dmitry_natalia_1994">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Divorce"/>
+        <Family:divorceParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#dmitry_sokolov"/>
+        <Family:divorceParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#natalia_ivanova"/>
+        <Family:divorceYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1994</Family:divorceYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#divorce_marina_denis_2016 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#divorce_marina_denis_2016">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Divorce"/>
+        <Family:divorceParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#denis_orlov"/>
+        <Family:divorceParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marina_petrova"/>
+        <Family:divorceYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2016</Family:divorceYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#divorce_oleg_irina_1998 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#divorce_oleg_irina_1998">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Divorce"/>
+        <Family:divorceParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#irina_smirnova"/>
+        <Family:divorceParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#oleg_petrov"/>
+        <Family:divorceYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1998</Family:divorceYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#divorce_olga_roman_2006 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#divorce_olga_roman_2006">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Divorce"/>
+        <Family:divorceParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#olga_sokolova"/>
+        <Family:divorceParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#roman_belov"/>
+        <Family:divorceYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2006</Family:divorceYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#dmitry_kozlov -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#dmitry_kozlov">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Male"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#vera_kozlova"/>
+        <Family:hasSpouse rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#elena_ivanova_jr"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1987</Family:birthYear>
+        <Family:name>Дмитрий Козлов</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#dmitry_sokolov -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#dmitry_sokolov">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Male"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#ilya_sokolov"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#olga_sokolova"/>
+        <Family:hasFather rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#nikolai_sokolov"/>
+        <Family:hasMother rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#elena_sokolova"/>
+        <Family:hasSpouse rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#natalia_ivanova"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1953</Family:birthYear>
+        <Family:name>Дмитрий Соколов</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#egor_orlov -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#egor_orlov">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Male"/>
+        <Family:hasFather rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#denis_orlov"/>
+        <Family:hasMother rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marina_petrova"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2011</Family:birthYear>
+        <Family:name>Егор Орлов</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#elena_ivanova_jr -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#elena_ivanova_jr">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Female"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#vera_kozlova"/>
+        <Family:hasFather rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#andrei_ivanov"/>
+        <Family:hasMother rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#galina_sokolova"/>
+        <Family:hasSpouse rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#dmitry_kozlov"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1988</Family:birthYear>
+        <Family:name>Елена Иванова Мл.</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#elena_sokolova -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#elena_sokolova">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Female"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#dmitry_sokolov"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#galina_sokolova"/>
+        <Family:hasSpouse rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#nikolai_sokolov"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1930</Family:birthYear>
+        <Family:deathYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2001</Family:deathYear>
+        <Family:name>Елена Соколова</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#galina_sokolova -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#galina_sokolova">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Female"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#elena_ivanova_jr"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#pavel_ivanov_jr"/>
+        <Family:hasFather rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#nikolai_sokolov"/>
+        <Family:hasMother rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#elena_sokolova"/>
+        <Family:hasSpouse rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#andrei_ivanov"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1957</Family:birthYear>
+        <Family:name>Галина Соколова</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#georgiy_petrov -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#georgiy_petrov">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Male"/>
+        <Family:hasFather rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#oleg_petrov"/>
+        <Family:hasMother rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#natalia_ivanova"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2002</Family:birthYear>
+        <Family:name>Георгий Петров</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#ilya_sokolov -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#ilya_sokolov">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Male"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#alena_sokolova_jr"/>
+        <Family:hasFather rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#dmitry_sokolov"/>
+        <Family:hasMother rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#natalia_ivanova"/>
+        <Family:hasSpouse rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marina_petrova"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1984</Family:birthYear>
+        <Family:name>Илья Соколов</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#irina_smirnova -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#irina_smirnova">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Female"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#alexey_petrov"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marina_petrova"/>
+        <Family:hasFather rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#sergey_smirnov"/>
+        <Family:hasMother rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#maria_smirnova"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1960</Family:birthYear>
+        <Family:name>Ирина Смирнова</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#ivan_petrov -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#ivan_petrov">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Male"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#oleg_petrov"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#tatiana_petrova"/>
+        <Family:hasSpouse rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#anna_petrova"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1930</Family:birthYear>
+        <Family:deathYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1998</Family:deathYear>
+        <Family:name>Иван Петров</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#kirill_belov -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#kirill_belov">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Male"/>
+        <Family:hasFather rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#roman_belov"/>
+        <Family:hasMother rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#olga_sokolova"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2001</Family:birthYear>
+        <Family:name>Кирилл Белов</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#maksim_ivanov -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#maksim_ivanov">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Male"/>
+        <Family:hasFather rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#pavel_ivanov_jr"/>
+        <Family:hasMother rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#daria_morozova"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2013</Family:birthYear>
+        <Family:name>Максим Иванов</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#maria_smirnova -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#maria_smirnova">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Female"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#irina_smirnova"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#viktor_smirnov"/>
+        <Family:hasSpouse rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#sergey_smirnov"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1937</Family:birthYear>
+        <Family:deathYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2012</Family:deathYear>
+        <Family:name>Мария Смирнова</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marina_petrova -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marina_petrova">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Female"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#alena_sokolova_jr"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#egor_orlov"/>
+        <Family:hasFather rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#oleg_petrov"/>
+        <Family:hasMother rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#irina_smirnova"/>
+        <Family:hasSpouse rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#denis_orlov"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1985</Family:birthYear>
+        <Family:name>Марина Петрова</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_alexey_yulia_2006 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_alexey_yulia_2006">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Marriage"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#alexey_petrov"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#yulia_kuznetsova"/>
+        <Family:marriageYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2006</Family:marriageYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_andrei_galina_1983 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_andrei_galina_1983">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Marriage"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#andrei_ivanov"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#galina_sokolova"/>
+        <Family:marriageYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1983</Family:marriageYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_anna_mikhail_2008 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_anna_mikhail_2008">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Marriage"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#anna_smirnova_jr"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#mikhail_fedorov"/>
+        <Family:marriageYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2008</Family:marriageYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_dmitry_natalia_1978 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_dmitry_natalia_1978">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Marriage"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#dmitry_sokolov"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#natalia_ivanova"/>
+        <Family:marriageYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1978</Family:marriageYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_elena_dmitry_2010 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_elena_dmitry_2010">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Marriage"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#dmitry_kozlov"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#elena_ivanova_jr"/>
+        <Family:marriageYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2010</Family:marriageYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_ilya_marina_2019 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_ilya_marina_2019">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Marriage"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#ilya_sokolov"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marina_petrova"/>
+        <Family:marriageYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2019</Family:marriageYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_ivan_anna_1952 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_ivan_anna_1952">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Marriage"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#anna_petrova"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#ivan_petrov"/>
+        <Family:marriageYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1952</Family:marriageYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_marina_denis_2009 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_marina_denis_2009">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Marriage"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#denis_orlov"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marina_petrova"/>
+        <Family:marriageYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2009</Family:marriageYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_nikolai_elena_1950 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_nikolai_elena_1950">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Marriage"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#elena_sokolova"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#nikolai_sokolov"/>
+        <Family:marriageYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1950</Family:marriageYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_oleg_irina_1980 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_oleg_irina_1980">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Marriage"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#irina_smirnova"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#oleg_petrov"/>
+        <Family:marriageYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1980</Family:marriageYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_oleg_natalia_2000 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_oleg_natalia_2000">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Marriage"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#natalia_ivanova"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#oleg_petrov"/>
+        <Family:marriageYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2000</Family:marriageYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_olga_roman_2000 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_olga_roman_2000">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Marriage"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#olga_sokolova"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#roman_belov"/>
+        <Family:marriageYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2000</Family:marriageYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_olga_sergey_2010 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_olga_sergey_2010">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Marriage"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#olga_sokolova"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#sergey_smirnov_jr"/>
+        <Family:marriageYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2010</Family:marriageYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_pavel_daria_2011 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_pavel_daria_2011">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Marriage"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#daria_morozova"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#pavel_ivanov_jr"/>
+        <Family:marriageYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2011</Family:marriageYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_pavel_olga_1954 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_pavel_olga_1954">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Marriage"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#olga_ivanova"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#pavel_ivanov"/>
+        <Family:marriageYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1954</Family:marriageYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_sergey_maria_1957 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_sergey_maria_1957">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Marriage"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#maria_smirnova"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#sergey_smirnov"/>
+        <Family:marriageYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1957</Family:marriageYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_tatiana_viktor_1982 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marriage_tatiana_viktor_1982">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Marriage"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#tatiana_petrova"/>
+        <Family:marriageParticipant rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#viktor_smirnov"/>
+        <Family:marriageYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1982</Family:marriageYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#mikhail_fedorov -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#mikhail_fedorov">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Male"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#oksana_fedorova"/>
+        <Family:hasSpouse rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#anna_smirnova_jr"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1984</Family:birthYear>
+        <Family:name>Михаил Федоров</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#natalia_ivanova -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#natalia_ivanova">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Female"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#georgiy_petrov"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#ilya_sokolov"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#olga_sokolova"/>
+        <Family:hasFather rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#pavel_ivanov"/>
+        <Family:hasMother rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#olga_ivanova"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1959</Family:birthYear>
+        <Family:name>Наталия Иванова</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#nikolai_sokolov -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#nikolai_sokolov">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Male"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#dmitry_sokolov"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#galina_sokolova"/>
+        <Family:hasSpouse rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#elena_sokolova"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1928</Family:birthYear>
+        <Family:deathYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1990</Family:deathYear>
+        <Family:name>Николай Соколов</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#oksana_fedorova -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#oksana_fedorova">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Female"/>
+        <Family:hasFather rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#mikhail_fedorov"/>
+        <Family:hasMother rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#anna_smirnova_jr"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2009</Family:birthYear>
+        <Family:name>Оксана Федорова</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#oleg_petrov -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#oleg_petrov">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Male"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#alexey_petrov"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#georgiy_petrov"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#marina_petrova"/>
+        <Family:hasFather rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#ivan_petrov"/>
+        <Family:hasMother rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#anna_petrova"/>
+        <Family:hasSpouse rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#irina_smirnova"/>
+        <Family:hasSpouse rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#natalia_ivanova"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1955</Family:birthYear>
+        <Family:name>Олег Петров</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#olga_ivanova -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#olga_ivanova">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Female"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#andrei_ivanov"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#natalia_ivanova"/>
+        <Family:hasSpouse rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#pavel_ivanov"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1934</Family:birthYear>
+        <Family:deathYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1999</Family:deathYear>
+        <Family:name>Ольга Иванова</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#olga_sokolova -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#olga_sokolova">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Female"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#kirill_belov"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#polina_smirnova"/>
+        <Family:hasFather rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#dmitry_sokolov"/>
+        <Family:hasMother rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#natalia_ivanova"/>
+        <Family:hasSpouse rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#roman_belov"/>
+        <Family:hasSpouse rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#sergey_smirnov_jr"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1979</Family:birthYear>
+        <Family:name>Ольга Соколова</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#pavel_ivanov -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#pavel_ivanov">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Male"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#andrei_ivanov"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#natalia_ivanova"/>
+        <Family:hasSpouse rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#olga_ivanova"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1933</Family:birthYear>
+        <Family:deathYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1988</Family:deathYear>
+        <Family:name>Павел Иванов</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#pavel_ivanov_jr -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#pavel_ivanov_jr">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Male"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#maksim_ivanov"/>
+        <Family:hasFather rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#andrei_ivanov"/>
+        <Family:hasMother rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#galina_sokolova"/>
+        <Family:hasSpouse rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#daria_morozova"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1984</Family:birthYear>
+        <Family:name>Павел Иванов Мл.</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#polina_smirnova -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#polina_smirnova">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Female"/>
+        <Family:hasFather rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#sergey_smirnov_jr"/>
+        <Family:hasMother rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#olga_sokolova"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2012</Family:birthYear>
+        <Family:name>Полина Смирнова</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#roman_belov -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#roman_belov">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Male"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#kirill_belov"/>
+        <Family:hasSpouse rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#olga_sokolova"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1978</Family:birthYear>
+        <Family:name>Роман Белов</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#sergey_smirnov -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#sergey_smirnov">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Male"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#irina_smirnova"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#viktor_smirnov"/>
+        <Family:hasSpouse rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#maria_smirnova"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1935</Family:birthYear>
+        <Family:deathYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2005</Family:deathYear>
+        <Family:name>Сергей Смирнов</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#sergey_smirnov_jr -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#sergey_smirnov_jr">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Male"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#polina_smirnova"/>
+        <Family:hasFather rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#viktor_smirnov"/>
+        <Family:hasMother rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#tatiana_petrova"/>
+        <Family:hasSpouse rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#olga_sokolova"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1983</Family:birthYear>
+        <Family:name>Сергей Смирнов Мл.</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#sofia_petrova -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#sofia_petrova">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Female"/>
+        <Family:hasFather rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#alexey_petrov"/>
+        <Family:hasMother rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#yulia_kuznetsova"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2009</Family:birthYear>
+        <Family:name>София Петрова</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#tatiana_petrova -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#tatiana_petrova">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Female"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#anna_smirnova_jr"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#sergey_smirnov_jr"/>
+        <Family:hasFather rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#ivan_petrov"/>
+        <Family:hasMother rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#anna_petrova"/>
+        <Family:hasSpouse rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#viktor_smirnov"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1958</Family:birthYear>
+        <Family:name>Татьяна Петрова</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#vera_kozlova -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#vera_kozlova">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Female"/>
+        <Family:hasFather rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#dmitry_kozlov"/>
+        <Family:hasMother rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#elena_ivanova_jr"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2011</Family:birthYear>
+        <Family:name>Вера Козлова</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#viktor_smirnov -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#viktor_smirnov">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Male"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#anna_smirnova_jr"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#sergey_smirnov_jr"/>
+        <Family:hasFather rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#sergey_smirnov"/>
+        <Family:hasMother rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#maria_smirnova"/>
+        <Family:hasSpouse rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#tatiana_petrova"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1962</Family:birthYear>
+        <Family:name>Виктор Смирнов</Family:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/kapar/ontologies/2025/10/Family#yulia_kuznetsova -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#yulia_kuznetsova">
+        <rdf:type rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#Female"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#artem_petrov"/>
+        <Family:hasChild rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#sofia_petrova"/>
+        <Family:hasSpouse rdf:resource="http://www.semanticweb.org/kapar/ontologies/2025/10/Family#alexey_petrov"/>
+        <Family:birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1982</Family:birthYear>
+        <Family:name>Юлия Кузнецова</Family:name>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
